@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Noorani Restaurant — The neighbourhood kitchen.</title>
+<meta name="description" content="Noorani Restaurant, Johar Road, Rawalpindi. Order on WhatsApp.">
+<meta name="theme-color" content="#0a0806">
+<meta property="og:title" content="Noorani Restaurant">
+<meta property="og:description" content="The neighbourhood kitchen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0a0806; --ink-2:#0f0c0a; --ink-3:#141010;
+  --cream:#f2ebdd; --soft:#cdc2b0; --muted:#918675;
+  --line:rgba(242,235,221,.13); --line-2:rgba(242,235,221,.07);
+  --accent:#d4a72c; --max:1200px;
+  --ease:cubic-bezier(.22,.68,.28,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:var(--ink); color:var(--cream);
+  font-family:'Manrope',system-ui,-apple-system,sans-serif;
+  font-weight:400; line-height:1.62; -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 26px}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;letter-spacing:-.022em;line-height:.94}
+.eyebrow{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.num{font-variant-numeric:tabular-nums}
+
+/* ---------- preview bar ---------- */
+.pbar{
+  position:relative;z-index:80;background:#171210;border-bottom:1px solid var(--line-2);
+  padding:8px 16px;text-align:center;font-size:11.5px;color:#a89c8a;letter-spacing:.01em;
+}
+.pbar b{color:var(--cream);font-weight:600}
+.pbar a{color:var(--accent)}
+
+/* ---------- nav ---------- */
+.nav{
+  position:sticky;top:0;z-index:70;
+  background:rgba(10,8,6,.78);backdrop-filter:blur(16px) saturate(1.2);
+  border-bottom:1px solid var(--line-2);
+}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:24px}
+.brand{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;letter-spacing:.005em;white-space:nowrap}
+.brand em{font-style:normal;color:var(--accent)}
+.nav-links{display:flex;gap:34px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#b3a794}
+.nav-links a{transition:color .3s var(--ease)}
+.nav-links a:hover{color:var(--cream)}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:13px 22px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;
+  border:1px solid transparent;transition:all .3s var(--ease);white-space:nowrap;
+}
+.btn svg{width:15px;height:15px;fill:currentColor;flex:none}
+.wa-ico{display:inline-flex;align-items:center;flex:none}
+.btn-solid{background:var(--accent);color:#0b0804}
+.btn-solid:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.btn-ghost{border-color:rgba(242,235,221,.28);color:var(--cream)}
+.btn-ghost:hover{border-color:rgba(242,235,221,.6);background:rgba(242,235,221,.05)}
+.btn-sm{padding:10px 16px;font-size:10px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:center;overflow:hidden;padding:88px 0 76px}
+.glow{position:absolute;inset:-20% -10% auto -10%;height:130%;z-index:0;
+  background-size:cover;background-position:center;
+  filter:blur(70px) saturate(.5) brightness(.55);opacity:.5;transform:scale(1.1)}
+.veil{position:absolute;inset:0;z-index:1;
+  background:
+    radial-gradient(90% 60% at 18% 8%, rgba(212,167,44,.10), transparent 62%),
+    linear-gradient(180deg, rgba(10,8,6,.72) 0%, rgba(10,8,6,.55) 42%, rgba(10,8,6,.93) 82%, var(--ink) 100%);
+}
+.grain{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.35;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.42'/%3E%3C/svg%3E")}
+.hero-in{position:relative;z-index:3;width:100%}
+.hero h1{font-size:clamp(46px,8.4vw,104px);max-width:17ch;margin:22px 0 0}
+.hero h1 .thin{font-style:italic;font-weight:500;color:#dccdb2}
+.hero-sub{margin-top:26px;max-width:44ch;font-size:clamp(14.5px,1.35vw,17px);font-weight:300;color:#cfc3b1}
+.hero-cta{display:flex;gap:12px;margin-top:38px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:26px;margin-top:56px;flex-wrap:wrap;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8b8070}
+.hero-meta b{color:var(--cream);font-weight:600}
+
+/* ---------- marquee ---------- */
+.strip{border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);background:#0c0a08;overflow:hidden;padding:14px 0}
+.strip-track{display:flex;gap:40px;width:max-content;animation:slide 38s linear infinite;white-space:nowrap}
+.strip span{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:#7d7365}
+.strip i{color:var(--accent);font-style:normal}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- section frame ---------- */
+section{position:relative;padding:108px 0}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:52px;flex-wrap:wrap}
+.shead h2{font-size:clamp(34px,5vw,60px);margin-top:14px}
+.shead p{color:var(--muted);font-size:13.5px;max-width:34ch;font-weight:300}
+.idx{font-size:10.5px;letter-spacing:.24em;color:#6b6255;text-transform:uppercase}
+
+/* ---------- story ---------- */
+.story{background:var(--ink-2);border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.story-lead{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3.1vw,38px);line-height:1.28;color:var(--cream);font-weight:500;letter-spacing:-.015em}
+.story p{margin-top:24px;color:#b7ac9b;font-size:15px;font-weight:300;max-width:48ch}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-2);margin-top:44px;border:1px solid var(--line-2)}
+.fact{background:var(--ink-2);padding:22px 18px}
+.fact b{display:block;font-family:'Cormorant Garamond',serif;font-size:34px;line-height:1;color:var(--cream)}
+.fact b small{font-size:20px;color:var(--accent)}
+.fact span{display:block;margin-top:8px;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- menu ---------- */
+.menu{background:var(--ink)}
+.tabs{display:flex;gap:0;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:44px}
+.tab{padding:14px 20px 13px;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#8f8474;
+  border-bottom:2px solid transparent;transition:all .25s var(--ease);font-weight:600}
+.tab:first-child{padding-left:0}
+.tab:hover{color:var(--cream)}
+.tab.on{color:var(--accent);border-bottom-color:var(--accent)}
+.menu-cols{columns:2;column-gap:72px}
+@media(max-width:860px){.menu-cols{columns:1}}
+.mgroup{break-inside:avoid;margin-bottom:44px}
+.mgroup h3{font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.mrow{display:flex;gap:14px;align-items:flex-start;padding:16px 0 15px;border-bottom:1px solid var(--line-2);
+  transition:background .25s;cursor:pointer;text-align:left;width:100%}
+.mrow:hover{background:rgba(242,235,221,.025)}
+.m-info{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.m-name{display:block;font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;line-height:1.25;letter-spacing:-.01em}
+.m-desc{display:block;font-size:11.5px;color:#867c6d;margin-top:3px;font-weight:300;line-height:1.5}
+.m-right{display:flex;align-items:center;gap:12px;flex:none}
+.m-price{font-size:13px;font-weight:600;color:#d8ccb9;letter-spacing:.01em}
+.m-add{width:26px;height:26px;border:1px solid var(--line);color:#b3a794;display:grid;place-items:center;
+  font-size:15px;line-height:1;transition:all .2s;flex:none}
+.mrow:hover .m-add{border-color:var(--accent);color:var(--accent);background:rgba(212,167,44,.07)}
+.m-add:active{transform:scale(.9)}
+
+/* ---------- visit ---------- */
+.visit{background:var(--ink-2);border-top:1px solid var(--line-2)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.hours{width:100%;border-collapse:collapse;margin-top:6px}
+.hours td{padding:14px 0;border-bottom:1px solid var(--line-2);font-size:13.5px;color:#b0a594}
+.hours td:last-child{text-align:right;color:var(--cream);font-variant-numeric:tabular-nums}
+.hours tr:last-child td{border-bottom:none}
+.block{margin-top:34px}
+.block b{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:9px;font-weight:700}
+.block p{color:#b7ac9b;font-size:14.5px;font-weight:300;line-height:1.8}
+.tlink{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:11px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--accent);border-bottom:1px solid rgba(212,167,44,.35);padding-bottom:4px}
+
+/* ---------- cta ---------- */
+.cta{position:relative;overflow:hidden;text-align:center;padding:112px 0;border-top:1px solid var(--line-2);background:#0b0907}
+.cta .glow{opacity:.28;filter:blur(90px) saturate(.4) brightness(.5)}
+.cta h2{font-size:clamp(38px,6.4vw,76px);margin:16px 0 20px;position:relative;z-index:3}
+.cta p{color:#a89c8a;max-width:42ch;margin:0 auto 34px;font-weight:300;font-size:14.5px;position:relative;z-index:3}
+.cta .btn{position:relative;z-index:3}
+
+/* ---------- footer ---------- */
+footer{padding:42px 0 100px;border-top:1px solid var(--line-2);font-size:12px;color:#6f6659}
+.foot{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;align-items:center}
+.foot a{color:#9c9182}
+.credits{margin-top:20px;font-size:10px;line-height:1.8;color:#554e44;max-width:76ch}
+
+/* ---------- cart ---------- */
+.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:90;
+  background:rgba(13,10,8,.97);backdrop-filter:blur(18px);
+  border-top:1px solid rgba(242,235,221,.16);
+  transform:translateY(105%);transition:transform .42s var(--ease);box-shadow:0 -18px 48px rgba(0,0,0,.55)}
+.cartbar.up{transform:none}
+body.has-cart{padding-bottom:86px}
+body.has-cart .toast{bottom:104px}
+.cart-in{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 0}
+.cart-l{display:flex;align-items:center;gap:14px;min-width:0}
+.cart-count{width:34px;height:34px;border-radius:50%;background:var(--accent);color:#0b0804;
+  display:grid;place-items:center;font-size:13px;font-weight:800;flex:none}
+.cart-txt{font-size:12px;color:#a89c8a;letter-spacing:.02em;min-width:0}
+.cart-txt b{display:block;color:var(--cream);font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cart-r{display:flex;align-items:center;gap:12px;flex:none}
+.cart-clear{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#786e60;
+  border-bottom:1px solid transparent;transition:.2s}
+.cart-clear:hover{color:#c0b4a2;border-bottom-color:#786e60}
+
+/* ---------- modal ---------- */
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;
+  background:rgba(5,4,3,.82);backdrop-filter:blur(6px)}
+.modal.open{display:flex}
+.sheet{background:#100d0b;border:1px solid var(--line);width:100%;max-width:430px;padding:0;
+  max-height:88vh;max-height:88dvh;display:flex;flex-direction:column;overflow:hidden;animation:pop .3s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+.sheet-top{padding:26px 28px 0;flex:none}
+.sheet-body{padding:0 28px 10px;overflow-y:auto;min-height:0;flex:1 1 auto;overscroll-behavior:contain;
+  background:linear-gradient(#100d0b 30%,rgba(16,13,11,0)) top/100% 14px no-repeat}
+.sheet-foot{padding:16px 28px 22px;flex:none;border-top:1px solid var(--line-2);
+  background:#100d0b;box-shadow:0 -14px 24px -6px #100d0b}
+.sheet h3{font-family:'Cormorant Garamond',serif;font-size:28px;margin-bottom:6px}
+.sheet p.hint{font-size:12px;color:#8b8070;margin-bottom:18px;line-height:1.65}
+.ln{display:flex;justify-content:space-between;gap:14px;font-size:13px;padding:8px 0;border-bottom:1px solid var(--line-2)}
+.ln em{font-style:normal;color:var(--muted);font-size:11.5px;display:block;margin-top:2px}
+.ln b{font-weight:600;color:#d8ccb9;white-space:nowrap}
+.tot{display:flex;justify-content:space-between;font-size:14px;padding:12px 0 2px;font-weight:700}
+.tot span:last-child{color:var(--accent);font-size:17px}
+.field{margin-top:14px}
+.field label{display:block;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.field input,.field textarea{width:100%;background:#17130f;border:1px solid var(--line);color:var(--cream);
+  padding:10px 13px;font-family:inherit;font-size:13.5px;outline:none;transition:.2s;resize:vertical}
+.field input:focus,.field textarea:focus{border-color:rgba(212,167,44,.65)}
+.sheet .btn{width:100%;margin-top:0}
+.fine{font-size:10.5px;color:#655c50;margin-top:12px;text-align:center;line-height:1.6}
+.close{position:absolute;top:18px;right:20px;font-size:22px;color:#7a7062;line-height:1;padding:6px}
+.sheet-wrap{position:relative;width:100%;max-width:430px}
+
+/* ---------- toast ---------- */
+.toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,14px);z-index:120;
+  background:#17120e;border:1px solid rgba(212,167,44,.45);color:var(--cream);
+  padding:13px 20px;font-size:12.5px;letter-spacing:.02em;max-width:calc(100vw - 32px);
+  opacity:0;pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .85s var(--ease),transform .85s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .nav-links{display:none}
+  .story-grid,.visit-grid{grid-template-columns:1fr;gap:44px}
+  section{padding:76px 0}
+  .hero{min-height:auto;padding:64px 0 60px}
+  .hero-meta{margin-top:40px;gap:18px 26px}
+  .facts{grid-template-columns:1fr 1fr}
+  .fact:last-child{grid-column:span 2}
+  .cta{padding:80px 0}
+  footer{padding-bottom:112px}
+}
+@media(max-width:560px){
+  .wrap{padding:0 20px}
+  .hero h1{font-size:clamp(40px,11vw,58px)}
+  .hero-cta .btn{flex:1 1 100%}
+  .cart-in{padding:11px 0;gap:10px}
+  .cart-count{width:30px;height:30px;font-size:12px}
+  .cart-txt{font-size:11px}
+  .cart-txt b{font-size:12.5px;white-space:normal;line-height:1.3}
+  .cart-txt span{display:none}
+  .cart-r{gap:8px}
+  .cart-r .cart-clear{font-size:9.5px;letter-spacing:.08em}
+  .cart-r .btn{padding:11px 13px;font-size:10.5px}
+  .m-name{font-size:19px}
+  .menu-cols{column-gap:0}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+
+body{--accent:#c08a33}</style>
+</head>
+<body>
+
+<div class="pbar">Unofficial demo for <b>Noorani Restaurant</b> · sample menu · built by <b>Darkness X</b></div>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">Noorani <em>Restaurant</em></a>
+    <div class="nav-links">
+      <a href="#story">Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+    </div>
+    <a class="btn btn-solid btn-sm" href="#menu">Order now</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="glow" style="background-image:url('../assets/img/karahi.jpg')"></div>
+  <div class="veil"></div>
+  <div class="grain"></div>
+  <div class="wrap hero-in">
+    <div class="eyebrow">Johar Road, Rawalpindi</div>
+    <h1 class="serif">The<br><span class="thin">neighbourhood kitchen.</span></h1>
+    <p class="hero-sub">Karahi on the fire from noon. Familiar food, cooked properly, priced for every day.</p>
+    <div class="hero-cta">
+      <a class="btn btn-solid" href="#menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg> Order on WhatsApp</a>
+      <a class="btn btn-ghost" href="#menu">See the menu</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>Open today</b> · 12:00 — 23:30</div>
+      <div><b>2010</b> · serving</div>
+      <div><b>0%</b> · platform commission</div>
+    </div>
+  </div>
+</header>
+
+<div class="strip" aria-hidden="true">
+  <div class="strip-track"><span>Charcoal grill <i>·</i></span><span>Cooked to order <i>·</i></span><span>Order direct <i>·</i></span><span>No commission <i>·</i></span><span>Fresh daily <i>·</i></span><span>WhatsApp ordering <i>·</i></span><span>Charcoal grill <i>·</i></span><span>Cooked to order <i>·</i></span><span>Order direct <i>·</i></span><span>No commission <i>·</i></span><span>Fresh daily <i>·</i></span><span>WhatsApp ordering <i>·</i></span></div>
+</div>
+
+<section id="story" class="story">
+  <div class="wrap">
+    <div class="shead rv">
+      <div>
+        <div class="idx">01 — The kitchen</div>
+        <h2 class="serif">One idea, done properly.</h2>
+      </div>
+      <p>What we cook, and why it is worth the drive.</p>
+    </div>
+    <div class="story-grid rv">
+      <div>
+        <div class="story-lead">Karahi on the fire from noon. Familiar food, cooked properly, priced for every day.</div>
+        <p>The kind of place you come back to on a Tuesday. Same cook, same karahi, same price it was last month. That is the whole idea.</p>
+      </div>
+      <div>
+        <div class="facts">
+          <div class="fact"><b>2010</b><span>Serving since</span></div>
+          <div class="fact"><b>Rawalpindi</b><span>Kitchen</span></div>
+          <div class="fact"><b>0<small>%</small></b><span>Commission</span></div>
+        </div>
+        <div class="block">
+          <b>Ordering</b>
+          <p>Build your order below and tap send. It arrives in our WhatsApp with every item,
+          quantity and total already written out — no app, no account, no delivery platform
+          taking a cut.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="menu">
+  <div class="wrap">
+    <div class="shead rv">
+      <div>
+        <div class="idx">02 — The menu</div>
+        <h2 class="serif">Tap to add.</h2>
+      </div>
+      <p>Prices in PKR. Tap any dish to add it to your order.</p>
+    </div>
+    <div class="tabs rv" role="tablist"><button class="tab on" data-cat="all" role="tab" aria-selected="true">Everything</button><button class="tab" data-cat="Tandoor" role="tab" aria-selected="false">Tandoor</button><button class="tab" data-cat="Grill" role="tab" aria-selected="false">Grill</button><button class="tab" data-cat="Karahi" role="tab" aria-selected="false">Karahi</button><button class="tab" data-cat="Rice" role="tab" aria-selected="false">Rice</button><button class="tab" data-cat="Sides" role="tab" aria-selected="false">Sides</button><button class="tab" data-cat="Sweet" role="tab" aria-selected="false">Sweet</button></div>
+    <div class="menu-cols rv"><div class="mgroup" data-cat="Tandoor"><h3>Tandoor</h3><button class="mrow" data-name="Tandoori Naan" data-price="60" data-cat="Tandoor" type="button"><span class="m-info"><span class="m-name">Tandoori Naan</span><span class="m-desc">Fresh from the clay oven, brushed with butter</span></span><span class="m-right"><span class="m-price num">Rs 60</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Garlic Naan" data-price="180" data-cat="Tandoor" type="button"><span class="m-info"><span class="m-name">Garlic Naan</span><span class="m-desc">Crushed garlic, coriander, butter</span></span><span class="m-right"><span class="m-price num">Rs 180</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Roghni Naan" data-price="120" data-cat="Tandoor" type="button"><span class="m-info"><span class="m-name">Roghni Naan</span><span class="m-desc">Sesame, soft centre</span></span><span class="m-right"><span class="m-price num">Rs 120</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Kulcha" data-price="100" data-cat="Tandoor" type="button"><span class="m-info"><span class="m-name">Kulcha</span><span class="m-desc">Griddled, lightly crisp</span></span><span class="m-right"><span class="m-price num">Rs 100</span><span class="m-add" aria-hidden="true">+</span></span></button></div><div class="mgroup" data-cat="Grill"><h3>Grill</h3><button class="mrow" data-name="Chicken Tikka (Quarter)" data-price="520" data-cat="Grill" type="button"><span class="m-info"><span class="m-name">Chicken Tikka (Quarter)</span><span class="m-desc">Charcoal grilled, yoghurt marinade</span></span><span class="m-right"><span class="m-price num">Rs 520</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Seekh Kebab (4 pcs)" data-price="950" data-cat="Grill" type="button"><span class="m-info"><span class="m-name">Seekh Kebab (4 pcs)</span><span class="m-desc">Hand-minced, smoked over coal</span></span><span class="m-right"><span class="m-price num">Rs 950</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Malai Boti (Half)" data-price="1150" data-cat="Grill" type="button"><span class="m-info"><span class="m-name">Malai Boti (Half)</span><span class="m-desc">Cream marinade, very soft</span></span><span class="m-right"><span class="m-price num">Rs 1,150</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Chicken Wings (6 pcs)" data-price="780" data-cat="Grill" type="button"><span class="m-info"><span class="m-name">Chicken Wings (6 pcs)</span><span class="m-desc">Tandoor roasted</span></span><span class="m-right"><span class="m-price num">Rs 780</span><span class="m-add" aria-hidden="true">+</span></span></button></div><div class="mgroup" data-cat="Karahi"><h3>Karahi</h3><button class="mrow" data-name="Chicken Karahi (Half kg)" data-price="1650" data-cat="Karahi" type="button"><span class="m-info"><span class="m-name">Chicken Karahi (Half kg)</span><span class="m-desc">Tomato, ginger, green chilli</span></span><span class="m-right"><span class="m-price num">Rs 1,650</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Chicken Karahi (Full kg)" data-price="3200" data-cat="Karahi" type="button"><span class="m-info"><span class="m-name">Chicken Karahi (Full kg)</span><span class="m-desc">Tomato, ginger, green chilli</span></span><span class="m-right"><span class="m-price num">Rs 3,200</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Mutton Karahi (Half kg)" data-price="2900" data-cat="Karahi" type="button"><span class="m-info"><span class="m-name">Mutton Karahi (Half kg)</span><span class="m-desc">Slow cooked on the bone</span></span><span class="m-right"><span class="m-price num">Rs 2,900</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Daal Makhani" data-price="850" data-cat="Karahi" type="button"><span class="m-info"><span class="m-name">Daal Makhani</span><span class="m-desc">Black lentils, cooked overnight</span></span><span class="m-right"><span class="m-price num">Rs 850</span><span class="m-add" aria-hidden="true">+</span></span></button></div><div class="mgroup" data-cat="Rice"><h3>Rice</h3><button class="mrow" data-name="Chicken Pulao" data-price="520" data-cat="Rice" type="button"><span class="m-info"><span class="m-name">Chicken Pulao</span><span class="m-desc">Aged basmati, whole spice</span></span><span class="m-right"><span class="m-price num">Rs 520</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Chicken Biryani" data-price="480" data-cat="Rice" type="button"><span class="m-info"><span class="m-name">Chicken Biryani</span><span class="m-desc">Layered, saffron, plum</span></span><span class="m-right"><span class="m-price num">Rs 480</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Mutton Pulao" data-price="950" data-cat="Rice" type="button"><span class="m-info"><span class="m-name">Mutton Pulao</span><span class="m-desc">Slow cooked stock</span></span><span class="m-right"><span class="m-price num">Rs 950</span><span class="m-add" aria-hidden="true">+</span></span></button></div><div class="mgroup" data-cat="Sides"><h3>Sides</h3><button class="mrow" data-name="Raita" data-price="150" data-cat="Sides" type="button"><span class="m-info"><span class="m-name">Raita</span><span class="m-desc">Whipped yoghurt, cumin</span></span><span class="m-right"><span class="m-price num">Rs 150</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Salad" data-price="180" data-cat="Sides" type="button"><span class="m-info"><span class="m-name">Salad</span><span class="m-desc">Onion, cucumber, tomato</span></span><span class="m-right"><span class="m-price num">Rs 180</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Mint Chutney" data-price="80" data-cat="Sides" type="button"><span class="m-info"><span class="m-name">Mint Chutney</span><span class="m-desc">Ground fresh</span></span><span class="m-right"><span class="m-price num">Rs 80</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Mango Lassi" data-price="350" data-cat="Sides" type="button"><span class="m-info"><span class="m-name">Mango Lassi</span><span class="m-desc">Thick, cold</span></span><span class="m-right"><span class="m-price num">Rs 350</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Masala Chai" data-price="120" data-cat="Sides" type="button"><span class="m-info"><span class="m-name">Masala Chai</span><span class="m-desc">Boiled, cardamom</span></span><span class="m-right"><span class="m-price num">Rs 120</span><span class="m-add" aria-hidden="true">+</span></span></button></div><div class="mgroup" data-cat="Sweet"><h3>Sweet</h3><button class="mrow" data-name="Gulab Jamun (2 pcs)" data-price="250" data-cat="Sweet" type="button"><span class="m-info"><span class="m-name">Gulab Jamun (2 pcs)</span><span class="m-desc">Warm syrup</span></span><span class="m-right"><span class="m-price num">Rs 250</span><span class="m-add" aria-hidden="true">+</span></span></button><button class="mrow" data-name="Kheer" data-price="280" data-cat="Sweet" type="button"><span class="m-info"><span class="m-name">Kheer</span><span class="m-desc">Rice pudding, pistachio</span></span><span class="m-right"><span class="m-price num">Rs 280</span><span class="m-add" aria-hidden="true">+</span></span></button></div></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="shead rv">
+      <div>
+        <div class="idx">03 — Visit</div>
+        <h2 class="serif">Come hungry.</h2>
+      </div>
+    </div>
+    <div class="visit-grid rv">
+      <div>
+        <div class="block" style="margin-top:0">
+          <b>Address</b>
+          <p>Block 2C, Johar Road, Rawalpindi</p>
+        </div>
+        <div class="block">
+          <b>Orders &amp; reservations</b>
+          <p><a href="tel:+923460112174">+92 346 011 2174</a></p>
+        </div>
+        <a class="tlink" href="https://www.google.com/maps/search/?api=1&query=Noorani%20Restaurant%2C%20Block%202C%2C%20Johar%20Road%2C%20Rawalpindi" target="_blank" rel="noopener">Open in Google Maps →</a>
+      </div>
+      <div>
+        <div class="block" style="margin-top:0">
+          <b>Hours</b>
+          <table class="hours"><tr><td>Monday — Thursday</td><td>12:00 — 23:30</td></tr><tr><td>Friday</td><td>14:00 — 00:30</td></tr><tr><td>Saturday — Sunday</td><td>12:00 — 00:30</td></tr></table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="glow" style="background-image:url('../assets/img/karahi.jpg')"></div>
+  <div class="veil"></div>
+  <div class="wrap">
+    <div class="eyebrow">Order direct</div>
+    <h2 class="serif">Skip the commission.</h2>
+    <p>Send the order straight to our kitchen. No platform, no per-order fee, no menu you
+    cannot edit yourself.</p>
+    <a class="btn btn-solid" href="#menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg> Build your order</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="brand">Noorani <em>Restaurant</em></div>
+      <div>Block 2C, Johar Road, Rawalpindi</div>
+      <div><a href="tel:+923460112174">+92 346 011 2174</a></div>
+    </div>
+    <div class="credits">
+      Preview site built by Darkness X for Noorani Restaurant. Menu, prices, hours and copy are placeholders
+      for demonstration and are replaced with your own before launch. Food photography: public
+      domain / Creative Commons via Openverse, used as ambient texture only.
+    </div>
+  </div>
+</footer>
+
+<div class="cartbar" id="cartbar">
+  <div class="wrap cart-in">
+    <div class="cart-l">
+      <div class="cart-count num" id="cCount">0</div>
+      <div class="cart-txt"><b id="cTitle">Your order</b><span id="cSub">Tap dishes to add them</span></div>
+    </div>
+    <div class="cart-r">
+      <button class="cart-clear" id="cClear">Clear</button>
+      <button class="btn btn-solid btn-sm" id="cSend">Send <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal">
+  <div class="sheet-wrap">
+    <button class="close" id="mClose" aria-label="Close">&times;</button>
+    <div class="sheet">
+      <div class="sheet-top">
+        <h3 class="serif">Your order</h3>
+        <p class="hint" id="mHint">Check it, add your name, then send. It opens WhatsApp with everything written out.</p>
+      </div>
+      <div class="sheet-body">
+        <div id="mLines"></div>
+        <div class="tot"><span>Total</span><span id="mTotal">Rs 0</span></div>
+        <div class="field"><label for="fName">Your name</label><input id="fName" placeholder="e.g. Hamza" autocomplete="name"></div>
+        <div class="field"><label for="fNote">Notes (optional)</label><input id="fNote" placeholder="Less chilli, extra raita…"></div>
+        <div class="field"><label for="fAddr">Delivery address (optional)</label><input id="fAddr" placeholder="House, street, area"></div>
+      </div>
+      <div class="sheet-foot">
+        <button class="btn btn-solid" id="mGo"><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span id="mGoLabel">Send on WhatsApp</span></button>
+        <p class="fine" id="mFine">Opens WhatsApp with your order pre-filled. Nothing is sent until you press send there.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var WA_DEMO="", NAME="Noorani Restaurant";
+  if(!WA_DEMO){
+    var gl=document.getElementById('mGoLabel');
+    if(gl) gl.textContent='Copy order text';
+    var gh=document.getElementById('mHint');
+    if(gh) gh.textContent='Check it, add your name, then copy. This is exactly what the kitchen receives.';
+    var gf=document.getElementById('mFine');
+    if(gf) gf.textContent='Demo mode: copies the order to your clipboard. No real order is placed.';
+  }
+  var cart={}, order=[];
+  document.querySelectorAll('.mrow').forEach(function(row){
+    var nm=row.getAttribute('data-name'), pr=parseInt(row.getAttribute('data-price'),10);
+    row.addEventListener('click',function(){
+      if(!cart[nm]){cart[nm]={p:pr,q:0};order.push(nm);}
+      cart[nm].q++;
+      render(); pulse(row);
+    });
+  });
+  function pulse(el){el.style.background='rgba(212,167,44,.10)';setTimeout(function(){el.style.background='';},260);}
+  function money(n){return 'Rs '+n.toLocaleString('en-PK');}
+  function render(){
+    var c=0,t=0,n=0;
+    order.forEach(function(k){if(cart[k].q>0){c+=cart[k].q;t+=cart[k].q*cart[k].p;n++;}});
+    var bar=document.getElementById('cartbar');
+    document.getElementById('cCount').textContent=c;
+    document.getElementById('cTitle').textContent=c?(c+' item'+(c>1?'s':'')+' · '+money(t)):'Your order';
+    document.getElementById('cSub').textContent=c?(n+' dish'+(n>1?'es':'')+' selected'):'Tap dishes to add them';
+    if(c>0){bar.classList.add('up');document.body.classList.add('has-cart');}
+    else{bar.classList.remove('up');document.body.classList.remove('has-cart');}
+    return {c:c,t:t};
+  }
+  document.getElementById('cClear').addEventListener('click',function(){cart={};order=[];render();});
+  var modal=document.getElementById('modal');
+  document.getElementById('cSend').addEventListener('click',function(){openModal();});
+  document.getElementById('mClose').addEventListener('click',function(){modal.classList.remove('open');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('open');});
+  function openModal(){
+    var lines='',total=0;
+    order.forEach(function(k){
+      var it=cart[k]; if(!it||!it.q) return;
+      var sum=it.q*it.p; total+=sum;
+      lines+='<div class="ln"><div>'+k+'<em>'+it.q+' × '+money(it.p)+'</em></div><b>'+money(sum)+'</b></div>';
+    });
+    document.getElementById('mLines').innerHTML=lines||'<div class="ln"><div>No items yet</div><b>—</b></div>';
+    document.getElementById('mTotal').textContent=money(total);
+    modal.classList.add('open');
+  }
+  document.getElementById('mGo').addEventListener('click',function(){
+    var nm=document.getElementById('fName').value.trim();
+    var note=document.getElementById('fNote').value.trim();
+    var addr=document.getElementById('fAddr').value.trim();
+    var body='Assalam o Alaikum — order from '+NAME+':\n\n', total=0;
+    order.forEach(function(k){
+      var it=cart[k]; if(!it||!it.q) return;
+      var sum=it.q*it.p; total+=sum;
+      body+='• '+it.q+' × '+k+' — '+money(sum)+'\n';
+    });
+    body+='\nTotal: '+money(total)+'\n';
+    if(nm) body+='Name: '+nm+'\n';
+    if(addr) body+='Address: '+addr+'\n';
+    if(note) body+='Note: '+note+'\n';
+    body+='\n(Sent from the website)';
+    if(WA_DEMO){
+      window.open('https://wa.me/'+WA_DEMO+'?text='+encodeURIComponent(body),'_blank');
+      return;
+    }
+    var done=function(){
+      modal.classList.remove('open');
+      var t=document.getElementById('toast');
+      if(!t){t=document.createElement('div');t.id='toast';t.className='toast';document.body.appendChild(t);}
+      t.textContent='Order copied — exactly what the kitchen receives.';
+      t.classList.add('on');
+      setTimeout(function(){t.classList.remove('on');},3400);
+    };
+    var fallback=function(txt){
+      var ta=document.createElement('textarea');ta.value=txt;
+      ta.style.position='fixed';ta.style.opacity='0';ta.style.pointerEvents='none';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(ta);
+    };
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(body).then(done,function(){fallback(body);done();});
+    } else { fallback(body); done(); }
+  });
+  document.querySelectorAll('.tab').forEach(function(t){
+    t.addEventListener('click',function(){
+      document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-selected','false');});
+      t.classList.add('on');t.setAttribute('aria-selected','true');
+      var cat=t.getAttribute('data-cat');
+      document.querySelectorAll('.mgroup').forEach(function(g){
+        g.style.display=(cat==='all'||g.getAttribute('data-cat')===cat)?'':'none';
+      });
+    });
+  });
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{threshold:.1});
+    document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  } else { document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');}); }
+  render();
+})();
+</script>
+</body>
+</html>
