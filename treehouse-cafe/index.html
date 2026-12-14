@@ -49,7 +49,9 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
   padding:8px 16px;text-align:center;font-size:11.5px;color:#a89c8a;letter-spacing:.01em;
 }
 .pbar b{color:var(--cream);font-weight:600}
-.pbar a{color:var(--accent)}
+.pbar a{color:var(--accent);text-decoration:none}
+.pbar a b{border-bottom:1px dotted rgba(242,235,221,.32)}
+.pbar a:hover b{color:var(--accent);border-bottom-color:var(--accent)}
 
 /* ---------- nav ---------- */
 .nav{
@@ -173,6 +175,16 @@ footer{padding:42px 0 100px;border-top:1px solid var(--line-2);font-size:12px;co
 .foot{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;align-items:center}
 .foot a{color:#9c9182}
 .credits{margin-top:20px;font-size:10px;line-height:1.8;color:#554e44;max-width:76ch}
+.madeby{
+  display:flex;gap:18px;justify-content:space-between;align-items:center;flex-wrap:wrap;
+  margin-top:26px;padding:15px 17px;border:1px solid var(--line-2);border-radius:13px;
+  background:linear-gradient(180deg,rgba(242,235,221,.045),rgba(242,235,221,.012));
+}
+.madeby .mb-k{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;
+  color:var(--cream);letter-spacing:-.012em;line-height:1.15}
+.madeby .mb-s{font-size:9.5px;letter-spacing:.15em;text-transform:uppercase;color:#8d8274;margin-top:5px}
+.madeby .btn{flex:none}
+@media(max-width:600px){.madeby{gap:13px}.madeby .btn{width:100%;justify-content:center}}
 
 /* ---------- cart ---------- */
 .cartbar{position:fixed;left:0;right:0;bottom:0;z-index:90;
@@ -272,7 +284,7 @@ body{--accent:#c08b5c}</style>
 </head>
 <body>
 
-<div class="pbar">Unofficial demo for <b>TreeHouse Cafe</b> · sample menu · built by <b>Darkness X</b></div>
+<div class="pbar">Unofficial demo for <b>TreeHouse Cafe</b> · sample menu · built by <a href="https://darkness0258.github.io/Portfolio/restaurants/" target="_blank" rel="noopener"><b>Darkness X</b></a></div>
 
 <nav class="nav">
   <div class="wrap nav-in">
@@ -403,6 +415,13 @@ body{--accent:#c08b5c}</style>
       <div class="brand">TreeHouse <em>Cafe</em></div>
       <div>Rana Market, F-7/2, Islamabad</div>
       <div><a href="tel:+923331529746">+92 333 152 9746</a></div>
+    </div>
+    <div class="madeby">
+      <div>
+        <div class="mb-k">Want this for your restaurant?</div>
+        <div class="mb-s">Own menu · WhatsApp orders · 0% commission</div>
+      </div>
+      <a class="btn btn-ghost btn-sm" href="https://darkness0258.github.io/Portfolio/restaurants/" target="_blank" rel="noopener">See pricing &rarr;</a>
     </div>
     <div class="credits">
       Preview site built by Darkness X for TreeHouse Cafe. Menu, prices, hours and copy are placeholders
