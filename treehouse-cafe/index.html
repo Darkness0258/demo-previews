@@ -225,9 +225,12 @@ body.has-cart .toast{bottom:104px}
 /* ---------- toast ---------- */
 .toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,14px);z-index:120;
   background:#17120e;border:1px solid rgba(212,167,44,.45);color:var(--cream);
-  padding:13px 20px;font-size:12.5px;letter-spacing:.02em;max-width:calc(100vw - 32px);
+  padding:14px 20px 15px;font-size:12.5px;line-height:1.55;letter-spacing:.02em;
+  max-width:min(430px,calc(100vw - 32px));
   opacity:0;pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease)}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+.toast b{color:var(--accent);font-weight:700}
+.toast span{display:block;margin-top:5px;color:var(--muted,#a89c8b)}
 
 /* ---------- reveal ---------- */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .85s var(--ease),transform .85s var(--ease)}
@@ -516,9 +519,9 @@ body{--accent:#c08b5c}</style>
       modal.classList.remove('open');
       var t=document.getElementById('toast');
       if(!t){t=document.createElement('div');t.id='toast';t.className='toast';document.body.appendChild(t);}
-      t.textContent='Order copied — exactly what the kitchen receives.';
+      t.innerHTML='<b>Order copied to clipboard.</b><span>That is exactly what '+NAME+' would receive on WhatsApp — one clean message, 0% commission.</span>';
       t.classList.add('on');
-      setTimeout(function(){t.classList.remove('on');},3400);
+      setTimeout(function(){t.classList.remove('on');},5600);
     };
     var fallback=function(txt){
       var ta=document.createElement('textarea');ta.value=txt;
